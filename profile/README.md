@@ -11,7 +11,7 @@
 
 <br>
 
-|  |  |
+| Servizio | Cosa fa |
 |---|---|
 | **Office** | Segue il lavoro d'ufficio che si ripete: segreteria, documenti, scadenze e amministrazione operativa. |
 | **Projects** | Coordina un progetto con un obiettivo e una scadenza, dall'avvio alla consegna. |
